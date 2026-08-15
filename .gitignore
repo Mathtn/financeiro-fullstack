@@ -34,3 +34,9 @@ dist/
 # Logs
 # ==============================
 *.log
+
+# ==============================
+# Documentação pessoal (não vai para o GitHub)
+# ==============================
+docs/
+PROGRESSO.md
